@@ -1,0 +1,8 @@
+audit,model,encoder_params,fusion_gate_params,head_decoder_params,total_params,other_params
+Audit 1,CUAA (Uncertainty-Weighted),24332067,1180672,1817363,27330102,0
+Audit 1,CUAA Capacity-Matched Control,24332067,1180672,1817363,27330102,0
+Audits 2 & 4,CardioNet+ (Meta-Content Gate),57984,315779,16897,390660,0
+Audits 2 & 4,CardioNet+ (Quality-Only Gate),57984,265987,16897,340868,0
+Audits 2 & 4,CardioNet+ Capacity Control,57984,265344,50433,373761,0
+Audit 3,Wearable Stress Fusion (Learned),137280,25218,8449,170947,0
+Audit 3,Wearable Stress Capacity Control,137280,0,17281,154561,0

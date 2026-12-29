@@ -1,0 +1,13 @@
+audit,split,n_samples,n_unique_patients,n_positive,pos_rate,extra_info
+Audit 1 (MIMIC-CXR-JPG + CheXmask),train,4186,3590,2084,0.4978499761108457,"Total images=5970, Total unique patients=5093"
+Audit 1 (MIMIC-CXR-JPG + CheXmask),val,872,739,442,0.5068807339449541,"Total images=5970, Total unique patients=5093"
+Audit 1 (MIMIC-CXR-JPG + CheXmask),test,912,764,454,0.49780701754385964,"Total images=5970, Total unique patients=5093"
+Audit 3 (WESAD Wearable),train,3294,9,1202,0.3649058894960534,"subjects=S10,S11,S13,S14,S15,S16,S17,S2,S3"
+Audit 3 (WESAD Wearable),val,1083,3,381,0.3518005540166205,"subjects=S4,S5,S6"
+Audit 3 (WESAD Wearable),test,1088,3,385,0.3538602941176471,"subjects=S7,S8,S9"
+Audit 2 (Matched CardioNet+),train,32727,32727,3673,0.11223149081797903,"cxr_present=32727, cxr_absent=0"
+Audit 2 (Matched CardioNet+),val,7142,7142,745,0.10431251750210026,"cxr_present=7142, cxr_absent=0"
+Audit 2 (Matched CardioNet+),test,6996,6996,792,0.11320754716981132,"cxr_present=6996, cxr_absent=0"
+Audit 4 (Structural CXR Absence),train,91493,91493,9978,0.10905752352638999,"cxr_present=32727, cxr_absent=58766"
+Audit 4 (Structural CXR Absence),val,19641,19641,2112,0.107530166488468,"cxr_present=7142, cxr_absent=12499"
+Audit 4 (Structural CXR Absence),test,19487,19487,2101,0.10781546672140402,"cxr_present=6996, cxr_absent=12491"

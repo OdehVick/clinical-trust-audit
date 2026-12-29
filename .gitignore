@@ -1,0 +1,16 @@
+# Never commit restricted patient data, raw caches, or model checkpoints
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.csv.gz
+*.zip
+*.pkl
+data_cache/
+checkpoints/
+raw_wearables/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
