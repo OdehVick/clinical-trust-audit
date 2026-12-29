@@ -2,7 +2,7 @@
 
 **A Pre-Specified Multi-Axis Intervention Audit of Uncertainty Gating, Reliability-Aware Fusion, and Explanations in Cardiovascular Deep Learning**
 
-*Odeh Victor Adeyi\*, Zhang Xiaoling*  
+Odeh Victor Adeyi  
 School of Information and Communication Engineering, University of Electronic Science and Technology of China (UESTC), Chengdu, Sichuan, China  
 *Correspondence:* Eddyvick59@gmail.com
 
@@ -10,7 +10,7 @@ School of Information and Communication Engineering, University of Electronic Sc
 
 ## Overview
 
-This repository contains the complete clean-room PyTorch implementations, SHA-256 patient-disjoint splitting scripts, frozen-weight counterfactual intervention operators, paired patient-level bootstrap Two One-Sided Tests (TOST) evaluation code, 15-fold leave-one-subject-out (LOSO) scripts, frozen aggregate five-seed result logs, and publication figure-generation notebooks accompanying our *Information Fusion* submission.
+This repository contains the complete clean-room PyTorch implementations, SHA-256 patient-disjoint splitting scripts, frozen-weight counterfactual intervention operators, paired patient-level bootstrap Two One-Sided Tests (TOST) evaluation code, 15-fold leave-one-subject-out (LOSO) scripts, frozen aggregate five-seed result logs, and publication figure-generation notebooks.
 
 We audit four representative cardiovascular deep learning regimes:
 
@@ -77,11 +77,9 @@ clinical-trust-audit/
 ```bibtex
 @article{adeyi2026clinicaltrustaudit,
   title   = {When Do Clinical Trust Mechanisms Act? A Pre-Specified Multi-Axis Intervention Audit of Uncertainty Gating, Reliability-Aware Fusion, and Explanations in Cardiovascular Deep Learning},
-  author  = {Adeyi, Odeh Victor and Zhang, Xiaoling},
-  journal = {Information Fusion},
+  author  = {Adeyi, Odeh Victor},
   year    = {2026},
-  note    = {Under review}
-}
+ }
 ```
 
 ## License
